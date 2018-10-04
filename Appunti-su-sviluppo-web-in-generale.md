@@ -5,3 +5,4 @@ Elenco degli argomenti letti:
 1. Lista dei software necessari: editor, web browser, editor grafici, git, grutn etc
 2. Reperire immagini senza diritti d'autore e google font
 [https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/What_will_your_website_look_like](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/What_will_your_website_look_like)
+3. Struttura del cartelle [https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/Dealing_with_files](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/Dealing_with_files)
