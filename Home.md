@@ -1,4 +1,4 @@
-Lo scopo di questo progetto è imparare le seguenti tecnologie e strumenti:
+Lo scopo di questo progetto è realizzare una sorta di guida onnicomprensiva per realizzare un progetto web con le seguenti tecnologie e strumenti:
 1. [GitHub](https://github.com/GabrieleCT/bootstrap-test/wiki/Appunti-su-GitHub)
 2. [Bootstrap](https://github.com/GabrieleCT/bootstrap-test/wiki/Appunti-su-Bootstrap)
 3. [React](https://github.com/GabrieleCT/bootstrap-test/wiki/Appunti-su-React)
