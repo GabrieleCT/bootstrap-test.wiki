@@ -1,4 +1,4 @@
-Questa è la pagina da cui sto iniziando le mie letture per lo sviluppo web:
+Questa è la pagina da iniziano le letture per avere un'infarinatura generale sullo sviluppo web:
 [https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web)
 
 Elenco degli argomenti letti:
@@ -12,4 +12,4 @@ Elenco degli argomenti letti:
 * l'inserimento di un font globale
 * il modello a scatole dei CSS (i concetti di _padding_, _border_, _margin_)
 * la proprietà _display_ (che sinteticamente viene riassunta [qui](https://css-tricks.com/almanac/properties/d/display/) o in [questa pagina](http://www.htmldog.com/guides/html/intermediate/spandiv/) dove viene spiegata la differenza tra div e span)
-6. **Elementi base di Javascript** 
+6. **Elementi base di Javascript** (da [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics))
