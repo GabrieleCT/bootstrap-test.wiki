@@ -6,6 +6,7 @@ Elenco degli argomenti letti:
 2. Reperire immagini senza diritti d'autore e google font
 [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/What_will_your_website_look_like)
 3. Struttura delle cartelle [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/Dealing_with_files)
+
 4. **Elementi base dell'html** [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics). Inoltre qualche argomento da approfondire potrebbe essere:
 * [OpenGraph](http://ogp.me/)
 * La [formattazione avanzata](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Advanced_text_formatting) dei testi
@@ -14,9 +15,11 @@ Elenco degli argomenti letti:
 * L'inserimento di video e audio ([qui](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content))
 * L'inserimento di contenuti appartenenti a siti esterni come YouTube e GoogleMaps: l'uso del tag `iframe` [qui](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies)
 * Uso di immagini responsive [qui](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images)
+
 5. **Elementi base dei CSS** [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics). In questa sezione sono stati analizzati:
 *  i diversi tipi di selettori: di elemento - es: _p_, di id - es: _#my-id_, di classe - es: _.my-class_, di attributo - es: _img[src]_, pseudo class - es: _a:hover_, pseudo element - es: _p::first-letter_. Per avere un'idea più ampia di tutti i tipi di selettori visitare [questa pagina](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
 * l'inserimento di un font globale
 * il modello a scatole dei CSS (i concetti di _padding_, _border_, _margin_)
 * la proprietà _display_ (che sinteticamente viene riassunta [qui](https://css-tricks.com/almanac/properties/d/display/) o in [questa pagina](http://www.htmldog.com/guides/html/intermediate/spandiv/) dove viene spiegata la differenza tra div e span)
+
 6. **Elementi base di Javascript** (da [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics))
