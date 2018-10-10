@@ -12,7 +12,7 @@ Elenco degli argomenti letti:
 * La struttura del _document_ e del sito web ([qui](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure))
 * L'uso delle immagini e del tag `<figure>` ([qui](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Images_in_HTML))
 * L'inserimento di video e audio ([qui](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content))
-* L'inserimento di contenuti appartenenti a siti esterni come YouTube e GoogleMaps: l'uso del tag `iframe`[qui](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies)
+* L'inserimento di contenuti appartenenti a siti esterni come YouTube e GoogleMaps: l'uso del tag `iframe` [qui](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies)
 5. **Elementi base dei CSS** [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics). In questa sezione sono stati analizzati:
 *  i diversi tipi di selettori: di elemento - es: _p_, di id - es: _#my-id_, di classe - es: _.my-class_, di attributo - es: _img[src]_, pseudo class - es: _a:hover_, pseudo element - es: _p::first-letter_. Per avere un'idea più ampia di tutti i tipi di selettori visitare [questa pagina](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
 * l'inserimento di un font globale
