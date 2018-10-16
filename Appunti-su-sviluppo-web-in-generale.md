@@ -28,3 +28,4 @@ Elenco degli argomenti letti:
 
 6. **Elementi base di Javascript** (da [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)). Invece per una giuda più approfondita visitare la [seguente pagina](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide). Seguono alcune note:
 * Uso di [async e defer](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript) nell'import di librerie js 
+* Differenza di uso e di scope tra ver e let ([qui](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Variables) e [qui](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let) )
