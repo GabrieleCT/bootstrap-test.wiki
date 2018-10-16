@@ -26,4 +26,5 @@ Elenco degli argomenti letti:
 * il modello a scatole dei CSS (i concetti di _padding_, _border_, _margin_)
 * la proprietà _display_ (che sinteticamente viene riassunta [qui](https://css-tricks.com/almanac/properties/d/display/) o in [questa pagina](http://www.htmldog.com/guides/html/intermediate/spandiv/) dove viene spiegata la differenza tra div e span)
 
-6. **Elementi base di Javascript** (da [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)). Invece per una giuda più approfondita visitare la [seguente pagina](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+6. **Elementi base di Javascript** (da [qui](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)). Invece per una giuda più approfondita visitare la [seguente pagina](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide). Seguono alcune note:
+* Uso di [async e defer](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript) nell'import di librerie js 
